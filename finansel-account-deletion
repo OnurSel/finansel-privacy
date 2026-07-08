@@ -1,71 +1,69 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Finansel Account Deletion</title>
-  <style>
-    body {
-      font-family: Arial, sans-serif;
-      max-width: 800px;
-      margin: 40px auto;
-      padding: 20px;
-      line-height: 1.6;
-      color: #222;
-    }
-    h1, h2 {
-      color: #111;
-    }
-    .box {
-      background: #f7f7f7;
-      border-radius: 10px;
-      padding: 16px;
-      margin: 16px 0;
-    }
-  </style>
-</head>
-<body>
-  <h1>Finansel Account Deletion</h1>
-  <p><strong>Last Updated:</strong> April 22, 2026</p>
+# Finansel — Hesap Silme / Account Deletion
 
-  <p>
-    If you would like to delete your Finansel account and associated data,
-    you can request account deletion by contacting us through the email below.
-  </p>
+> Bu metni Google Sites'ta AYRI bir sayfaya yapıştır (gizlilik politikasıyla aynı sitede ikinci sayfa olabilir). Play Console'daki "Veri silme" alanına bu sayfanın URL'ini gireceksin.
 
-  <div class="box">
-    <p><strong>Request Email:</strong> your@email.com</p>
-    <p><strong>Subject Line:</strong> Account Deletion Request</p>
-  </div>
+---
 
-  <h2>How to Request Deletion</h2>
-  <ol>
-    <li>Send an email to the address above.</li>
-    <li>Use the subject: <strong>Account Deletion Request</strong></li>
-    <li>Include your registered email address in the message.</li>
-  </ol>
+## Hesabınızı ve Verilerinizi Silme (Türkçe)
 
-  <h2>What Will Be Deleted</h2>
-  <p>
-    Upon verification of your request, your Finansel account and associated
-    personal data stored by the app will be deleted.
-  </p>
+**Finansel: Bütçe Yönetimi** uygulamasındaki hesabınızı ve tüm verilerinizi iki şekilde silebilirsiniz:
 
-  <h2>Retention</h2>
-  <p>
-    Some limited data may be retained temporarily where required for legal,
-    security, fraud prevention, billing, or regulatory compliance purposes.
-  </p>
+### 1. Uygulama içinden (önerilen — anında silinir)
 
-  <h2>Processing Time</h2>
-  <p>
-    We aim to process deletion requests within 7 business days.
-  </p>
+1. Uygulamayı açın ve giriş yapın.
+2. **Ayarlar** sekmesine gidin.
+3. En alttaki **Tehlikeli Bölge** bölümünde **"Hesabımı Kalıcı Olarak Sil"** butonuna dokunun.
+4. Kimliğinizi doğrulayın (şifre veya Google doğrulaması).
+5. Onayladığınızda hesabınız ve tüm verileriniz kalıcı olarak silinir.
 
-  <h2>Contact</h2>
-  <p>
-    If you have questions about account deletion, contact us at:
-    finansel.support@gmail.com
-  </p>
-</body>
-</html>
+### 2. E-posta ile talep
+
+Uygulamaya erişiminiz yoksa, **kayıtlı e-posta adresinizden** aşağıdaki adrese "Hesap Silme Talebi" konulu bir e-posta gönderin:
+
+**finansel.support@gmail.com**
+
+Talebiniz en geç **30 gün** içinde tamamlanır ve size bilgi verilir.
+
+### Silinen veriler
+
+Hesap silme işlemiyle şunların tamamı **geri getirilemez şekilde** silinir:
+
+- Giriş hesabınız (e-posta / Google)
+- Tüm gelir ve gider kayıtlarınız
+- Kategorileriniz, bütçeleriniz, birikim hedefleriniz ve tekrarlayan işlemleriniz
+- Buluttaki tüm uygulama verileriniz
+
+Silme sonrasında hiçbir veriniz saklanmaz. Yalnızca anonim çökme/tanılama kayıtları (kişisel kimlik içermez) Firebase Crashlytics saklama süresi boyunca (90 gün) sistemde kalabilir.
+
+---
+
+## Deleting Your Account and Data (English)
+
+You can delete your **Finansel: Budget Management** account and all associated data in two ways:
+
+### 1. In the app (recommended — immediate)
+
+1. Open the app and sign in.
+2. Go to the **Settings** tab.
+3. In the **Danger Zone** section at the bottom, tap **"Delete My Account Permanently"**.
+4. Verify your identity (password or Google verification).
+5. Once confirmed, your account and all data are permanently deleted.
+
+### 2. By e-mail request
+
+If you no longer have access to the app, send an e-mail titled "Account Deletion Request" **from your registered e-mail address** to:
+
+**finansel.support@gmail.com**
+
+Requests are completed within **30 days**.
+
+### What gets deleted
+
+Account deletion **irreversibly** removes:
+
+- Your sign-in account (e-mail / Google)
+- All income and expense records
+- Your categories, budgets, savings goals, and recurring entries
+- All app data stored in the cloud
+
+No personal data is retained after deletion. Only anonymous crash/diagnostic logs (containing no personal identity) may remain for the Firebase Crashlytics retention period (90 days).
